@@ -11,23 +11,26 @@ I'm a **Software Engineer** passionate about building high-performance backend s
 
 ### Background
  **SDE Intern at UKG (Jan 2026 – Jul 2026):**
-  * **Database Query Optimization:** 96% latency reduction across 12M+ records via composite B-tree indexing.
+  * **Database Query Optimization:** 96.4% latency reduction (5.5s → 200 ms) across 12M+ records via composite B-tree indexing.
   * **Conversational AI & Tool-Calling:** Context memory in MongoDB and 8-step tax reasoning with Vertex AI.
-  * **In-App Micro-Feature Delivery:** Integrated PayActiv support with LaunchDarkly canary flags and 179 unit tests.
+  * **In-App Support & Feature Delivery:** Integrated PayActiv call/email support with LaunchDarkly canary flags and 179+ automated Jest unit tests.
 *  **B.Tech in CSE (AI & ML)** @ **BIT Mesra** (2022 – 2026)
-*  **Codeforces Pupil** (Peak Global Rank: 3,763 / 19,000+)
+*  **700+ DSA Problems Solved** (400+ on LeetCode) | **Codeforces Pupil** (Peak Global Rank: 3,763 / 19,000+)
 
 ---
 
 ###  What I Work With
-* **Languages & Core:** C++, Python, SQL, TypeScript, JavaScript
-* **Backend & Systems:** FastAPI, Flask, Node.js, REST APIs, Redis, MongoDB, PostgreSQL, SQLite
-* **AI & LLMs:** LangGraph, Multi-Agent Systems, MCP, Tool-Calling, RAG, AST Parsing
-* **DevOps & Tools:** Docker, Kafka, CI/CD (GitHub Actions), LaunchDarkly, Git
+* **Languages & Core:** Go (Golang), C++, Python, SQL, Java, TypeScript, JavaScript
+* **Backend & Systems:** FastAPI, Node.js, REST APIs, Redis, PostgreSQL, MongoDB, SQLite
+* **AI & LLMs:** LangGraph, LangChain, Multi-Agent Systems, Tool-Calling, RAG, Tree-sitter AST
+* **DevOps & Tools:** Docker, Kafka, CI/CD (GitHub Actions), LaunchDarkly, CodeQL, Jest, Git
 
 ---
 
 ###  Highlighted Projects
+
+* **[RailCompanion](https://github.com/MehvishBashir0071/Railcompanion)** — Full-stack railway operations & passenger platform built in **Golang, PostgreSQL, and Redis**. Features a 2-Hop BFS route finder with a `uint64` bitwise seat-availability engine (**0.52 ns/op**), 2-way/3-way DFS berth swaps with Redis `SETNX` locks and ACID transactions, priority coach assistance with a 30s goroutine SLA Watchdog, and mid-journey AC seat upgrades with Digital EFT receipts.  
+   *Check out the [Live Deployed App](https://railcompanion-1.onrender.com/)*
 
 * **[AgenticSCR](https://github.com/MehvishBashir0071/AgenticSCR)** — Autonomous dual-agent secure code review pipeline in LangGraph. Built **DyRetriever** (an AST-based engine) that traces cross-file call-graphs in ~0.1s, slashing LLM prompt context by >95% while catching 100% of modular vulnerabilities.  
    *Check out the [Live PR Demo with real bot comments](https://github.com/MehvishBashir0071/agentic-scr-realworld-eval/pull/1)*
