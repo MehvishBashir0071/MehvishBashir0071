@@ -7,16 +7,16 @@
 
 I'm a **Software Engineer** passionate about building high-performance backend systems, distributed microservices, and practical **Agentic AI** pipelines.
 
-🎓 **B.Tech in CSE (AI & ML)** @ **BIT Mesra** (Nov 2022 – May 2026) | CGPA: 7.82 / 10
+🎓 **B.Tech in CSE (AI & ML)** @ **BIT Mesra** (Nov 2022 – May 2026)
 
 ---
 
 ### Experience
-**SDE Intern at UKG (Jan 2026 – Jul 2026 | Noida, India):**
-* **Database Query Optimization:** Optimized enterprise payroll and transaction retrieval across high-volume HRMS tables via composite B-tree indexing, eliminating 92K+ logical reads and 12M+ row scans to slash query execution time from 5.5s to 200 ms (96.4% faster).
-* **In-App Support Workflows:** Engineered end-to-end call and email support workflows in UKG Pro, integrating backend REST APIs with automated context forwarding to streamline employee pay-query escalation.
-* **Conversational AI & Tool-Calling:** Integrated intelligent calculation agents with enterprise REST APIs and Vertex AI via an 8-step intent and tool-calling workflow, automating complex multi-source statutory tax computations.
-* **Async Simulation Pipelines:** Engineered asynchronous simulation pipelines in Python and .NET with MongoDB session persistence for multi-turn modeling, guarded by feature flags and 179+ automated Jest unit/functional tests.
+**SDE Intern at UKG (Jan 2026 – Jul 2026 | Noida, India)**
+* **Query Optimization:** Cut payroll query latency by **96.4%** (5.5s → 200 ms) across 12M+ rows using composite B-tree indexing.
+* **In-App Support:** Built end-to-end call & email support workflows inside UKG Pro so employees can resolve pay queries without leaving the portal.
+* **AI & Tool-Calling:** Integrated calculation agents with Vertex AI and REST APIs via an 8-step workflow for real-time tax queries.
+* **Simulation & Testing:** Built async pay-simulation pipelines in Python & .NET with MongoDB memory, feature flags, and **179+ Jest tests**.
 
 ---
 
@@ -32,8 +32,11 @@ I'm a **Software Engineer** passionate about building high-performance backend s
 
 ### Highlighted Projects
 
-* **[RailCompanion](https://github.com/MehvishBashir0071/Railcompanion)** — Full-stack railway platform built in **Golang, PostgreSQL, and Redis**. Features a 2-Hop BFS route finder with a `uint64` bitwise seat-availability engine (**0.52 ns/op**), 2-way/3-way DFS berth swaps with Redis `SETNX` locks and strict ACID transactions, priority coach assistance with a 30s goroutine SLA Watchdog, and mid-journey AC seat upgrades with Digital EFT receipts.  
-   *Check out the [Live Demo](https://railcompanion-1.onrender.com/)*
+* **[RailCompanion](https://github.com/MehvishBashir0071/Railcompanion)** — Full-stack railway operations platform in **Golang, PostgreSQL, and Redis** (*[Live Demo](https://railcompanion-1.onrender.com/)*):
+  * **Find Your Route:** 2-Hop BFS route finder with a `uint64` bitwise engine evaluating multi-stop seat availability in **0.52 ns/op**.
+  * **Berth Swap:** 2-way and 3-way circular berth exchanges secured with Redis `SETNX` locks, OTP confirmation, and ACID transactions.
+  * **Coach Assistance:** Priority passenger & staff helpdesk using Redis Sorted Sets, Women's Safety routing, and a 30s goroutine SLA Watchdog.
+  * **Upgrade Your Seat:** Real-time AC vacancy scanner calculating Indian Railways tariff differences with instant Digital EFT receipts.
 
 * **[AgenticSCR](https://github.com/MehvishBashir0071/AgenticSCR)** — Autonomous dual-agent (Detector–Validator) pull-request review platform in **LangGraph**, grounded in a 50-rule CodeQL SAST base and 839-node MITRE CWE taxonomy. Built **DyRetriever** (Tree-sitter AST dependency engine) tracing multi-hop call-graphs in ~0.1s, slashing LLM context by >95% (~45,000 → ~410 tokens) and achieving 100% cross-file vulnerability detection via a containerized FastAPI webhook gateway (0.14 ms).  
    *Check out the [Live PR Demo with real bot comments](https://github.com/MehvishBashir0071/agentic-scr-realworld-eval/pull/1)*
